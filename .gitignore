@@ -1,0 +1,26 @@
+# WordPress
+.DS_Store
+Thumbs.db
+wp-config.php
+wp-content/uploads/*
+wp-content/cache/*
+wp-content/backup-db/*
+wp-content/advanced-cache.php
+wp-content/wp-cache-config.php
+wp-content/updraft/*
+
+# Plugin específico
+/node_modules/
+/vendor/
+*.log
+*.zip
+
+# IDEs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Sistema
+.env
+.env.local
